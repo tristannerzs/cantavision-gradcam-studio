@@ -1,0 +1,11 @@
+{
+  "app_name": "CantaVision Grad-CAM Studio",
+  "model_filename": "cantaloupe_model.keras",
+  "image_size": [224, 224],
+  "positive_label": "cantaloupe",
+  "negative_label": "not_cantaloupe",
+  "default_threshold": 0.5,
+  "max_upload_mb": 20,
+  "student_project_title": "Comparative Analysis of MobileNetV2 and EfficientNetB0 for Binary Cantaloupe Image Classification",
+  "preprocessing_note": "Selected ROI is resized to 224x224 and converted to float32 before prediction."
+}
