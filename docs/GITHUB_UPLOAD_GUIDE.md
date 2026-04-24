@@ -46,7 +46,7 @@ git init
 git add .
 git commit -m "Initial CantaVision Grad-CAM Studio website"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/cantavision-gradcam-cantaloupe-classifier.git
+git remote add origin https://github.com/tristannerzs/cantavision-gradcam-cantaloupe-classifier.git
 git push -u origin main
 ```
 
